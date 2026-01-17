@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Programme LCA – Retour Sport (Volley • Foot • Course)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fa;margin:0;color:#0f172a}
+    header{background:#1e3a8a;color:#fff;padding:24px;text-align:center}
+    .container{max-width:1100px;margin:auto;padding:20px}
+    .week{background:#fff;border-radius:14px;padding:20px;margin-bottom:22px;box-shadow:0 6px 14px rgba(0,0,0,.1)}
+    h2{color:#1e3a8a;margin-top:0}
+    details{margin-top:12px}
+    summary{cursor:pointer;font-weight:bold;font-size:16px}
+    .exercise{margin:16px 0;padding:16px;border-left:6px solid #3b82f6;background:#f1f5f9;border-radius:10px}
+    .exercise h4{margin:0 0 8px 0}
+    .meta{font-size:14px;color:#475569;margin-bottom:6px}
+    .img-box{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:12px;text-align:center}
+    .img-box img{max-width:100%;border-radius:8px}
+    .note{background:#ecfeff;border-left:6px solid #06b6d4;padding:14px;border-radius:10px;margin-top:14px}
+    .alert{background:#fff1f2;border-left:6px solid #ef4444;padding:14px;border-radius:10px;margin-top:14px}
+    footer{text-align:center;padding:20px;color:#475569}
+    .badge{display:inline-block;background:#dbeafe;color:#1e3a8a;padding:4px 10px;border-radius:999px;font-size:13px;margin-right:6px}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Programme Rééducation LCA – Retour Sport</h1>
+  <p>Volley-ball • Football • Course | Programme progressif 12 semaines</p>
+</header>
+
+<div class="container">
+
+<div class="note">
+<strong>Objectif :</strong> stabilité, confiance et retour au sport sans douleur.<br>
+<strong>Règles :</strong> pas de douleur vive, pas de gonflement le lendemain, progression contrôlée.
+</div>
+
+<!-- PHASE 1 -->
+<div class="week">
+<h2>Phase 1 – Semaines 1 à 3 : Mobilité & Contrôle</h2>
+<span class="badge">Fondation</span>
+<span class="badge">Amplitude</span>
+
+<details>
+<summary>Séance A (3–4x / semaine)</summary>
+
+<div class="exercise">
+<h4>Flexion contrôlée du genou</h4>
+<div class="meta">3 x 15 répétitions</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Knee_flexion_exercise.svg/512px-Knee_flexion_exercise.svg.png" alt="Flexion genou">
+<p>Assis ou allongé, ramène le talon vers les fesses sans forcer.</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Squat partiel</h4>
+<div class="meta">3 x 12 répétitions</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Squat_exercise.svg/512px-Squat_exercise.svg.png" alt="Squat partiel">
+<p>Descente contrôlée, genoux alignés.</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Équilibre sur une jambe</h4>
+<div class="meta">3 x 30–45 sec</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Single-leg_stance.svg/512px-Single-leg_stance.svg.png" alt="Equilibre une jambe">
+<p>Progression : yeux fermés.</p>
+</div>
+</div>
+
+</details>
+</div>
+
+<!-- PHASE 2 -->
+<div class="week">
+<h2>Phase 2 – Semaines 4 à 7 : Renforcement & Stabilité</h2>
+<span class="badge">Force</span>
+<span class="badge">Protection LCA</span>
+
+<details>
+<summary>Séance B (3x / semaine)</summary>
+
+<div class="exercise">
+<h4>Fentes avant</h4>
+<div class="meta">3 x 10 répétitions / jambe</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Lunge_exercise.svg/512px-Lunge_exercise.svg.png" alt="Fentes avant">
+<p>Contrôle la descente, tronc droit.</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Step-down</h4>
+<div class="meta">3 x 8 répétitions</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Step-down_exercise.svg/512px-Step-down_exercise.svg.png" alt="Step down">
+<p>Excellent pour le contrôle du genou.</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Gainage planche</h4>
+<div class="meta">3 x 30–45 sec</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Plank_exercise.svg/512px-Plank_exercise.svg.png" alt="Gainage">
+<p>Stabilité tronc = protection du genou.</p>
+</div>
+</div>
+
+</details>
+</div>
+
+<!-- PHASE 3 -->
+<div class="week">
+<h2>Phase 3 – Semaines 8 à 12 : Retour Sport (Volley • Foot)</h2>
+<span class="badge">Plyométrie</span>
+<span class="badge">Direction</span>
+
+<details>
+<summary>Séance C (2–3x / semaine)</summary>
+
+<div class="exercise">
+<h4>Sauts verticaux contrôlés (Volley)</h4>
+<div class="meta">3 x 6 répétitions</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jump_squat.svg/512px-Jump_squat.svg.png" alt="Sauts">
+<p>Saut + réception douce, genoux alignés.</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Changements de direction légers (Foot)</h4>
+<div class="meta">3 x 20–30 sec</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Agility_drill_cones.svg/512px-Agility_drill_cones.svg.png" alt="Agilité">
+<p>Pas de pivot violent, priorité au contrôle.</p>
+</div>
+</div>
+
+<div class="exercise">
+<h4>Course progressive</h4>
+<div class="meta">10–20 min</div>
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Jogging.svg/512px-Jogging.svg.png" alt="Course">
+<p>Marche → trot → course légère.</p>
+</div>
+</div>
+
+</details>
+</div>
+
+<div class="alert">
+<strong>STOP & Consulte :</strong> douleur mécanique, blocage, gonflement, instabilité.
+</div>
+
+</div>
+
+<footer>
+<p>Programme éducatif – conçu pour reprise sportive progressive après LCA</p>
+</footer>
+
+<script>
+// Simple checklist system using localStorage
+const checks = document.querySelectorAll('input[type="checkbox"]');
+checks.forEach(chk => {
+  const id = chk.id;
+  chk.checked = localStorage.getItem(id) === 'true';
+  chk.addEventListener('change', () => {
+    localStorage.setItem(id, chk.checked);
+  });
+});
+</script>
+</body>
+</html>
